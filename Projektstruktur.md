@@ -1,6 +1,6 @@
 Das Angular-Frontend von Pigeon Connects folgt einer klar strukturierten Ordnerorganisation. Die Hauptbestandteile liegen in diesen zentralen Verzeichnissen:
 
-pages/
+
 Enthält die Hauptseiten-Komponenten der App:
 
 login/ → Login-Seite
