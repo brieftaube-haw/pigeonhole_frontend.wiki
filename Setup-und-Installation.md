@@ -3,7 +3,9 @@ Dieses Kapitel beschreibt, wie du das Frontend-Projekt lokal installierst, start
 Voraussetzungen:
 
 **Node.js**: Laufzeitumgebung für JavaScript
+
 **npm**: Paketmanager
+
 **Angular CLI**: Globale Angular-Befehle (ng serve, ng build, ...)
 __________________________________________________________________
 
