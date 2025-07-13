@@ -9,7 +9,7 @@ Voraussetzungen:
 **Angular CLI**: Globale Angular-Befehle (ng serve, ng build, ...)
 __________________________________________________________________
 
-Angular CLI installierst du mit:
+Angular CLI installieren mit:
 **npm install -g @angular/cli**
 
 
