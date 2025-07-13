@@ -1,18 +1,30 @@
 Dieses Kapitel beschreibt, wie du das Frontend-Projekt lokal installierst, startest und entwickelst.
+ 
+Voraussetzungen:
 
-🔍 Voraussetzungen:
+**Node.js**: Laufzeitumgebung für JavaScript
+**npm**: Paketmanager
+**Angular CLI**: Globale Angular-Befehle (ng serve, ng build, ...)
+__________________________________________________________________
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Tool | Version (empfohlen) | Beschreibung
--- | -- | --
-Node.js | ≥ 18.x | Laufzeitumgebung für JavaScript
-npm | wird mit Node installiert | Paketmanager
-Angular CLI | ≥ 16.x | Globale Angular-Befehle (ng serve, ng build, ...)
+Angular CLI installierst du mit:
+**npm install -g @angular/cli**
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
+Projekt installieren:
+git clone https://github.com/brieftaube-haw/pigeonhole_frontend.git
+
+Abhängigkeiten installieren:
+npm install
+
+🚀 App starten: **ng serve**
+
+Dann ist die App unter http://localhost:4200 erreichbar.
+
+
+Das Frontend ist für die Kommunikation mit einem Java-Backend über HTTP-Requests ausgelegt. **Die Backend-URL: http://localhost:8080/api**
+
+
+
 
 
