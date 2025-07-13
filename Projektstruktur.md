@@ -1,6 +1,10 @@
 Das Angular-Frontend von Pigeon Connects folgt einer klar strukturierten Ordnerorganisation. Die Hauptbestandteile liegen in diesen zentralen Verzeichnissen:
 
 
+`<pre> src/ ├── app/ │ ├── pages/ │ │ ├── chat/ │ │ │ ├── chat.component.ts │ │ │ ├── chat.component.html │ │ │ └── chat.component.css │ │ ├── login/ │ │ │ ├── login.component.ts │ │ │ ├── login.component.html │ │ │ └── login.component.css │ │ └── register/ │ │ ├── register.component.ts │ │ ├── register.component.html │ │ └── register.component.css │ │ │ ├── shared/ │ │ ├── alert-box/ │ │ │ └── alert-box.component.* │ │ ├── footer/ │ │ │ └── footer.component.* │ │ └── google-sign-in/ (optional / vorbereitet) │ │ │ ├── services/ │ │ ├── chat.service.ts │ │ ├── nachricht.service.ts │ │ └── user.service.ts │ │ │ ├── models/ │ │ └── chat.model.ts │ │ │ ├── app.routes.ts │ └── app.config.ts │ ├── assets/ │ ├── pigeon.jpg │ └── icons/ │ ├── instagram.png │ ├── arroba.png │ └── twitter.png │ ├── index.html ├── main.ts └── styles.css </pre>`
+
+
+
 pages/ 
 Enthält die Hauptseiten-Komponenten der App:
 
