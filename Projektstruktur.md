@@ -60,21 +60,8 @@ _______________________________________________
 
 Weitere wichtige Dateien:
 
-`<html>`
-`<body>`
-`<!--StartFragment--><html><head></head><body>`
-`Datei | Beschreibung`
-`-- | --`
-`app.routes.ts | Definiert die Routing-Pfade`
-`app.config.ts | App-Konfiguration inkl. Routing & HTTP-Setup`
-`main.ts | Einstiegspunkt der App`
-`index.html | Wurzel-HTML der Anwendung`
-`styles.css | globale Styles (optional, bei Bedarf)`
-
-`</body></html><!--EndFragment-->`
-`</body>`
-`</html>`
-
-
+app.routes.ts
+app.config.ts
+main.ts usw.
 
 
