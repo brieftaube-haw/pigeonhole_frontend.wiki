@@ -62,19 +62,13 @@ Die Nachricht erscheint sofort im Verlauf
 
 ____________________________________________________
 
-**Emojis und Reaktionen**
+**Emojis**
 
  **Emojis einfügen**
 Klicke auf das Emoji-Button links vom Eingabefeld
 
 Wähle ein Emoji aus, es wird automatisch eingefügt
 
- **Auf Nachrichten reagieren**
-Fahre mit der Maus über eine empfangene Nachricht
-
-Ein Reaktionsmenü erscheint
-
-Klicke auf z. B. 👍, ❤️ oder 💩 → Die Reaktion wird angezeigt
 
 ____________________________________________________
 
