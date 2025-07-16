@@ -42,7 +42,7 @@ Nach dem Login befindest du dich in der Chat-Oberfläche.
  **Chats auswählen**
 In der linken Sidebar siehst du deine aktuellen Chats
 
-Neue Nachrichten sind gelb markiert (has-new-msg)
+Neue Nachrichten sind gelb markiert 
 
 Klicke auf einen Chat, um ihn zu öffnen
 
