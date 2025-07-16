@@ -1,4 +1,4 @@
-Das Angular-Frontend von Pigeon Connects folgt einer klar strukturierten Ordnerorganisation. Die Hauptbestandteile liegen in diesen zentralen Verzeichnissen:
+Das Angular-Frontend von Brieftaube folgt einer klar strukturierten Ordnerorganisation. Die Hauptbestandteile liegen in diesen zentralen Verzeichnissen:
 
 
 ```plaintext
