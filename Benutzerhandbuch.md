@@ -17,7 +17,7 @@ Bei Erfolg wirst du automatisch zum Login weitergeleitet
 
 Hinweis: Der Benutzername muss eindeutig sein
 
-<img width="620" height="802" alt="image" src="https://github.com/user-attachments/assets/536f1383-3c77-4b33-aee4-8737b4913eb1" />
+<img width="420" height="602" alt="image" src="https://github.com/user-attachments/assets/536f1383-3c77-4b33-aee4-8737b4913eb1" />
 
 ____________________________________________________
 
