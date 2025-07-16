@@ -46,7 +46,8 @@ Neue Nachrichten sind gelb markiert (has-new-msg)
 
 Klicke auf einen Chat, um ihn zu öffnen
 
-<img width="1372" height="455" alt="image" src="https://github.com/user-attachments/assets/877611c7-94ce-46c0-885b-54741ae48628" />
+<img width="1372" height="455" alt="image" src="https://github.com/user-attachments/assets/9c1c6c77-a375-49e5-bc62-4cffbe5cf780" />
+
 
 
  **Neue Chats starten**
@@ -75,6 +76,8 @@ Klicke auf das Emoji-Button links vom Eingabefeld
 
 Wähle ein Emoji aus, es wird automatisch eingefügt
 
+
+<img width="382" height="487" alt="image" src="https://github.com/user-attachments/assets/1da85761-2cc0-40b7-82b4-8d0218912444" />
 
 ____________________________________________________
 
