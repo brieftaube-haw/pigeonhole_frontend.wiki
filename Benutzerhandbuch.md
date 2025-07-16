@@ -1,4 +1,4 @@
-Dieses Kapitel erklärt Schritt für Schritt, wie man die Pigeon Connects Web-App verwendet – von der Registrierung bis zum Chatten mit anderen Nutzern:
+Dieses Kapitel erklärt Schritt für Schritt, wie man die Brieftaube Web-App verwendet – von der Registrierung bis zum Chatten mit anderen Nutzern:
 
 **Registrierung**:
 Wenn du noch keinen Account hast:
@@ -46,12 +46,18 @@ Neue Nachrichten sind gelb markiert (has-new-msg)
 
 Klicke auf einen Chat, um ihn zu öffnen
 
+<img width="1372" height="455" alt="image" src="https://github.com/user-attachments/assets/877611c7-94ce-46c0-885b-54741ae48628" />
+
+
  **Neue Chats starten**
 Klick auf "Chat erstellen"
 
 Gib den Benutzernamen der anderen Person ein (wichtig: Er muss auch registriert sein)
 
 Es wird ein neuer Chat angelegt (sofern noch nicht vorhanden)
+
+<img width="606" height="290" alt="image" src="https://github.com/user-attachments/assets/7d07f677-8679-4770-9af1-cbd7ceb333c5" />
+
 
 **Nachrichten schreiben**
 Tippe deine Nachricht ins Textfeld unten
