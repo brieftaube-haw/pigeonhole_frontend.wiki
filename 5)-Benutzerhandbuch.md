@@ -46,7 +46,7 @@ Neue Nachrichten sind gelb markiert (has-new-msg)
 
 Klicke auf einen Chat, um ihn zu öffnen
 
-<img width="1372" height="455" alt="image" src="https://github.com/user-attachments/assets/9c1c6c77-a375-49e5-bc62-4cffbe5cf780" />
+<img width="1372" height="455" alt="image" src="https://github.com/user-attachments/assets/26e840c1-8a5f-45e2-9507-efe7841434a7" />
 
 
 
